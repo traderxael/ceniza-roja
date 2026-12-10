@@ -1,0 +1,29 @@
+{
+  "name": "EndingStats",
+  "type": "object",
+  "properties": {
+    "ending": {
+      "type": "string",
+      "enum": ["amanecer", "verdad", "frecuencia"],
+      "description": "Final alcanzado por el jugador"
+    },
+    "helped_survivor": {
+      "type": "boolean",
+      "description": "Si rescato al superviviente en la Torre (Ep. 1)"
+    },
+    "shared_supplies": {
+      "type": "boolean",
+      "description": "Si compartio suministros con el convoy (Ep. 2)"
+    },
+    "confianza": {
+      "type": "integer",
+      "description": "Confianza final con Mara"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["superviviente", "normal", "apocaliptica"],
+      "default": "normal"
+    }
+  },
+  "required": ["ending"]
+}

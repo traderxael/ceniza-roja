@@ -1,0 +1,71 @@
+{
+  "name": "CampaignSave",
+  "type": "object",
+  "properties": {
+    "slot_key": {
+      "type": "string",
+      "description": "Identificador de ranura de guardado del jugador"
+    },
+    "player_name": {
+      "type": "string",
+      "description": "Alias del jugador"
+    },
+    "chapter": {
+      "type": "integer",
+      "description": "Indice del capitulo actual (0=Prologo, 1..3=Episodios)"
+    },
+    "stage": {
+      "type": "integer",
+      "description": "Indice de la etapa actual"
+    },
+    "unlocked": {
+      "type": "integer",
+      "description": "Maximo capitulo desbloqueado"
+    },
+    "hp": {
+      "type": "number",
+      "description": "Salud actual"
+    },
+    "medkits": {
+      "type": "integer",
+      "description": "Botiquines portatiles guardados"
+    },
+    "grenades": {
+      "type": "integer",
+      "description": "Granadas de fragmentacion"
+    },
+    "scrap": {
+      "type": "integer",
+      "description": "Chatarra acumulada para mejoras"
+    },
+    "confianza": {
+      "type": "integer",
+      "description": "Nivel de confianza de Mara"
+    },
+    "flags": {
+      "type": "object",
+      "description": "Decisiones narrativas tomadas"
+    },
+    "upgrades": {
+      "type": "object",
+      "description": "Niveles de mejora por arma (dmg, mag, reload)"
+    },
+    "weapons_unlocked": {
+      "type": "array",
+      "description": "Banderas de armas desbloqueadas"
+    },
+    "ammo_mag": {
+      "type": "array",
+      "description": "Municion en cargador por arma"
+    },
+    "ammo_reserve": {
+      "type": "array",
+      "description": "Municion de reserva por arma"
+    },
+    "horde_unlocked": {
+      "type": "boolean",
+      "description": "Si el Modo Horda fue desbloqueado"
+    }
+  },
+  "required": ["slot_key", "chapter", "stage"]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "LeaderboardEntry",
+  "type": "object",
+  "properties": {
+    "player_name": {
+      "type": "string",
+      "description": "Nombre del superviviente en el ranking global"
+    },
+    "mode": {
+      "type": "string",
+      "enum": ["campaign", "horde"],
+      "default": "campaign",
+      "description": "Modo de juego: campana o horda"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["superviviente", "normal", "apocaliptica"],
+      "default": "normal",
+      "description": "Nivel de dificultad"
+    },
+    "score": {
+      "type": "integer",
+      "description": "Puntaje total calculado"
+    },
+    "kills": {
+      "type": "integer",
+      "description": "Total de bajas confirmadas"
+    },
+    "accuracy": {
+      "type": "number",
+      "description": "Porcentaje de punteria (0-100)"
+    },
+    "waves_survived": {
+      "type": "integer",
+      "description": "Oleadas sobrevividas en Modo Horda"
+    },
+    "duration_seconds": {
+      "type": "integer",
+      "description": "Duracion de la partida en segundos"
+    },
+    "ending": {
+      "type": "string",
+      "enum": ["amanecer", "verdad", "frecuencia", "none"],
+      "default": "none",
+      "description": "Final alcanzado en campana"
+    }
+  },
+  "required": ["player_name", "mode", "score"]
+}

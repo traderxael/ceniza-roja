@@ -1,0 +1,21 @@
+{
+  "name": "ceniza-roja",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 8137",
+    "build": "vite build",
+    "preview": "vite preview --port 8137",
+    "voices": "python scripts/generate_voices.py --backend edge",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@base44/sdk": "latest",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "base44": "^0.3.10",
+    "vite": "^6.0.0"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "cast": {
+    "NARR": {
+      "edge_voice": "es-MX-JorgeNeural",
+      "rate": "-8%",
+      "pitch": "-6Hz",
+      "filter": "narrator"
+    },
+    "ELIÁN": {
+      "edge_voice": "es-CO-GonzaloNeural",
+      "rate": "-2%",
+      "pitch": "-2Hz",
+      "filter": "clean"
+    },
+    "MARA": {
+      "edge_voice": "es-MX-DaliaNeural",
+      "rate": "+2%",
+      "pitch": "+0Hz",
+      "filter": "clean"
+    },
+    "TOMÁS": {
+      "edge_voice": "es-CL-LorenzoNeural",
+      "rate": "-4%",
+      "pitch": "-3Hz",
+      "filter": "clean"
+    },
+    "DIRECTOR": {
+      "edge_voice": "es-AR-TomasNeural",
+      "rate": "-6%",
+      "pitch": "-5Hz",
+      "filter": "radio_heavy"
+    },
+    "RADIO": {
+      "edge_voice": "es-PE-AlexNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "filter": "radio"
+    }
+  },
+  "voices": [
+    { "id": "pro0_0", "w": "NARR", "t": "Nadie olvidó el sonido del cielo aquella noche. El Pulso duró exactamente once segundos." },
+    { "id": "pro0_1", "w": "NARR", "t": "En esos once segundos, las luces de Puerto Ceniza se apagaron para siempre... y algo más despertó bajo el humo." },
+    { "id": "pro0_2", "w": "RADIO", "t": "Atención todas las unidades de bomberos... falla eléctrica total en el puerto. ¡Los civiles están atacando en la avenida!" },
+    { "id": "pro0_3", "w": "ELIÁN", "t": "¡Aquí Elián Rojas, estación cuatro! El camión volcó en el cruce. ¡Si hay alguien con vida, responda!" },
+    { "id": "pro0_4", "w": "MARA", "t": "¡Eh, bombero! ¡Detrás de la patrulla! Si sabes usar esa pistola, sácame de aquí antes de que crucen la barricada." },
+    { "id": "pro0_5", "w": "NARR", "t": "Esa noche no hubo rescate. Solo dos desconocidos aprendiendo a sobrevivir entre cenizas." },
+
+    { "id": "proEnd_0", "w": "MARA", "t": "Llegamos al refugio. Cierra la reja, rápido. Esas cosas no dejan de correr." },
+    { "id": "proEnd_1", "w": "ELIÁN", "t": "Las sirenas se apagaron... toda la ciudad quedó en silencio." },
+    { "id": "proEnd_2", "w": "NARR", "t": "Doscientos catorce días después, el fuego todavía no termina de morir en Puerto Ceniza." },
+
+    { "id": "intro1_0", "w": "NARR", "t": "Día doscientos catorce tras el Pulso. La ceniza cae como nieve tibia sobre los edificios rotos." },
+    { "id": "intro1_1", "w": "NARR", "t": "Elián ya no apaga incendios. Ahora sostiene un rifle viejo y cuida la última esperanza que queda en pie." },
+    { "id": "intro1_2", "w": "ELIÁN", "t": "La radio del refugio lleva tres días muerta, Mara. Tres días de pura estática." },
+    { "id": "intro1_3", "w": "MARA", "t": "No grites, bombero. En esta calle los gritos se responden con mordidas... y ya tuve suficiente por hoy." },
+    { "id": "intro1_4", "w": "TOMÁS", "t": "La torre del norte todavía tiene batería de respaldo. Si suben y activan el Canal nueve, podremos oír al convoy del puerto." },
+    { "id": "intro1_5", "w": "MARA", "t": "Entonces muévete, Elián. Voy cubriendo tu espalda. Cuando esa antena encienda, por fin vamos a saber quién provocó el Pulso." },
+
+    { "id": "after1_0", "w": "RADIO", "t": "Si alguien recibe en Canal nueve... el convoy civil sigue en pie en el depósito... nos quedamos sin combustible... repito..." },
+    { "id": "after1_1", "w": "ELIÁN", "t": "¡Escuchaste eso, Mara! ¡Hay familias vivas en el depósito!" },
+    { "id": "after1_2", "w": "MARA", "t": "Hay un convoy varado, sin gasolina y con medio Puerto Ceniza hambriento en el camino. Justo lo que nos faltaba." },
+    { "id": "after1_3", "w": "DIRECTOR", "t": "Canal nueve... qué conmovedor. Apaguen esa antena ahora mismo, o sus preciadas familias jamás saldrán del puerto." },
+    { "id": "after1_4", "w": "MARA", "t": "Elián, mira abajo junto a la torre. Hay un superviviente herido pidiendo ayuda. Si lo cargamos perderemos tiempo." },
+    { "id": "after1_5", "w": "ELIÁN", "t": "Tú decides conmigo, Mara. ¿Qué hacemos con él?" },
+    { "id": "after1_6", "w": "MARA", "t": "Hecho. Vamos al depósito por ese combustible. Y si el Director quiere detenernos, que dé la cara." },
+
+    { "id": "after2_0", "w": "MARA", "t": "El motor arrancó. Lo logramos, Elián. Hay niños durmiendo allá atrás esperando cruzar la salida norte." },
+    { "id": "after2_1", "w": "TOMÁS", "t": "El problema es la Plaza Central. Los merodeadores del Director levantaron un cerco armado alrededor del monumento." },
+    { "id": "after2_2", "w": "ELIÁN", "t": "No para de repetir lo mismo por la radio: que entreguemos la frecuencia del Canal nueve y nos dejará pasar." },
+    { "id": "after2_3", "w": "MARA", "t": "Esa frecuencia no es solo una radio, Elián. Es la señal que controla el Pulso. Si él la conserva, nadie volverá a ser libre." },
+    { "id": "after2_4", "w": "TOMÁS", "t": "Antes de entrar a la plaza, las familias del camión se quedaron sin suministros médicos ni piezas para las puertas." },
+    { "id": "after2_5", "w": "ELIÁN", "t": "Puedo repartir lo que juntamos en el depósito... o guardarlo para el asalto." },
+    { "id": "after2_6", "w": "MARA", "t": "Prepara tus armas, bombero. Esta noche vamos a apagar el último incendio de Puerto Ceniza." },
+
+    { "id": "endingFinal_0", "w": "DIRECTOR", "t": "Impresionante, bombero... derribaste mi guardia. Te hago un último trato honesto: pasa tu convoy hacia el norte, pero dame la frecuencia." },
+    { "id": "endingFinal_1", "w": "ELIÁN", "t": "Mataste a media ciudad con esos once segundos. ¿Y si digo que no?" },
+    { "id": "endingFinal_2", "w": "MARA", "t": "Elián... después de todo lo que cruzamos, el Canal nueve está abierto. Sea lo que elijas, estoy contigo." },
+
+    { "id": "endingTrue_0", "w": "ELIÁN", "t": "Habla Elián Rojas desde Puerto Ceniza. El Pulso no fue un accidente: fue una señal controlada. ¡El Canal nueve vuelve a ser libre!" },
+    { "id": "endingTrue_1", "w": "RADIO", "t": "Aquí refugio costero sur... los copiamos fuerte y claro. ¡Preparamos vehículos para unirnos al convoy!" },
+    { "id": "endingTrue_2", "w": "MARA", "t": "¿Oyes eso, héroe? No estamos solos. Gracias por no soltar a nadie en el camino." },
+    { "id": "endingTrue_3", "w": "NARR", "t": "Porque eligieron salvar, compartir y decir la verdad, Puerto Ceniza respondió con cien voces. Por primera vez en doscientos quince días, amaneció." },
+
+    { "id": "endingGood_0", "w": "ELIÁN", "t": "Habla Elián Rojas. El Pulso fue provocado desde la torre del Director. El convoy sale rumbo al norte esta noche." },
+    { "id": "endingGood_1", "w": "MARA", "t": "Sube al camión, Elián. Ganamos la verdad... aunque el precio todavía nos pesa en los hombros." },
+    { "id": "endingGood_2", "w": "NARR", "t": "La frecuencia quedó libre y el convoy rompió el cerco. La ceniza sigue cayendo, pero el silencio se rompió para siempre." },
+
+    { "id": "endingDark_0", "w": "DIRECTOR", "t": "Sabia decisión, bombero. El convoy cruza el puente sin un rasguño... y el Canal nueve sigue perteneciendo al orden." },
+    { "id": "endingDark_1", "w": "ELIÁN", "t": "Las familias salieron vivas. Eso era todo lo que importaba... ¿verdad, Mara?" },
+    { "id": "endingDark_2", "w": "MARA", "t": "Sube al camión, Elián. No mires atrás." },
+    { "id": "endingDark_3", "w": "NARR", "t": "Hubo amanecer en el norte. Pero en Puerto Ceniza, una sola voz fría siguió mandando cada noche." }
+  ],
+  "radio": [
+    { "id": "radio_mara_cover", "w": "MARA", "filter": "radio", "t": "¡Te cubro el flanco, Elián! Avanza cuando tengas tiro limpio." },
+    { "id": "radio_mara_ambush", "w": "MARA", "filter": "radio", "t": "¡Emboscada! ¡Salieron de los callejones, mantente en cobertura!" },
+    { "id": "radio_mara_bruto", "w": "MARA", "filter": "radio", "t": "¡Cuidado! ¡Un Bruto blindado viene de frente! ¡Usa granadas o apúntale a la cabeza!" },
+    { "id": "radio_mara_stalker", "w": "MARA", "filter": "radio", "t": "¡Acechadores rápidos! ¡No dejes que te rodeen!" },
+    { "id": "radio_mara_lowhp", "w": "MARA", "filter": "radio", "t": "¡Elián, estás sangrando mucho! ¡Usa un botiquín ahora!" },
+    { "id": "radio_mara_truck", "w": "MARA", "filter": "radio", "t": "Estoy soldando el eje del camión. ¡Aguanta esa oleada unos segundos más!" },
+    { "id": "radio_mara_truck_done", "w": "MARA", "filter": "radio", "t": "¡Motor en marcha! ¡Todos arriba, salimos hacia la plaza!" },
+    { "id": "radio_mara_workbench", "w": "MARA", "filter": "radio", "t": "Juntaste buena chatarra. Pulsa B en cualquier momento seguro para mejorar tus armas." },
+    { "id": "radio_tomas_sniper", "w": "TOMÁS", "filter": "radio", "t": "Te dejé mi rifle francotirador Frecuencia en el camión. Úsalo con el cuatro para bajar a los tiradores." },
+    { "id": "radio_tomas_support", "w": "TOMÁS", "filter": "radio", "t": "¡Aquí Tomás! El superviviente que salvaste reforzó las defensas. ¡Estamos contigo en la plaza!" },
+    { "id": "radio_director_taunt", "w": "DIRECTOR", "filter": "radio_heavy", "t": "Bienvenidos a mi plaza. Mis hombres tienen orden de no dejar ceniza sobre ceniza." },
+    { "id": "radio_director_66", "w": "DIRECTOR", "filter": "radio_heavy", "t": "¡Escuadrón alfa, cierren el perímetro! ¡Pulso de interferencia activado!" },
+    { "id": "radio_director_33", "w": "DIRECTOR", "filter": "radio_heavy", "t": "¡Basta de juegos! ¡Suelten al Bruto! ¡Nadie toca ese repetidor!" },
+    { "id": "radio_horde_start", "w": "NARR", "filter": "narrator", "t": "Resistencia en la Plaza. Sobrevive cada oleada y mejora tu arsenal con chatarra." },
+    { "id": "radio_horde_clear", "w": "MARA", "filter": "radio", "t": "¡Oleada despejada! Tienes quince segundos para mejorar tus armas en la mesa." },
+    { "id": "radio_elian_grenade", "w": "ELIÁN", "filter": "clean", "t": "¡Granada fuera, cúbranse!" }
+  ]
+}

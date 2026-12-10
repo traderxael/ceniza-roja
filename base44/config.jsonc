@@ -1,0 +1,12 @@
+{
+  "name": "CENIZA ROJA",
+  "description": "Shooter 3D postapocaliptico en primera persona con campana en espanol latino, doblaje completo, mejoras con chatarra y Modo Horda.",
+  "visibility": "public",
+  "entitiesDir": "./entities",
+  "site": {
+    "installCommand": "yarn install",
+    "buildCommand": "yarn build",
+    "serveCommand": "yarn dev",
+    "outputDirectory": "./dist"
+  }
+}
